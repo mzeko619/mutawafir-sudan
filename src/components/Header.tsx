@@ -71,7 +71,7 @@ export function Header() {
             }}
             className="flex items-center gap-2.5 shrink-0 cursor-pointer"
           >
-            <img src="/icon.svg" alt="MUTAWAFIR" className="w-9 h-9 rounded-xl shadow-sm" />
+            <img src="/logo.png" alt="MUTAWAFIR" className="w-9 h-9 rounded-xl shadow-sm" />
             <div className="flex flex-col leading-none text-start">
               <span className="text-[17px] font-bold text-[#102A43] tracking-tight">
                 {lang === "ar" ? "مُتَوَفِّر" : "MUTAWAFIR"}
